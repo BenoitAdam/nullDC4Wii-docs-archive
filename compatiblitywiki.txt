@@ -562,6 +562,14 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 |
 | Audio issues but in game-cutscenes and fmv run well, if slow. Graphical problems in battles and the overworld.
 |-
+| Dave Mirra
+| {{Supported}}
+| {{Playable}}
+| GDI/EU
+| alpha0.62
+| CACHE_VERY_FAST
+| Very playable. Doesn't seem to need special presets.
+|-
 | Daytona USA
 | {{Supported}}
 | {{Playable}}
@@ -571,12 +579,20 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | TRANS_SORT for solving menu & logo flickering. Can use FPS_BOOST also
 |-
 | Dead or Alive 2
+| {{Playable}}
+| {{Verified}}
+| GDI/EU
+| alpha0.62
+| CACHE_FAST
+| Very slow on Wii (very demanding game)
+|-
+| Deadly skies
 | {{Verified}}
 | {{Verified}}
 | GDI/EU
-| alpha0.28
-| CACHE_NORMAL
-| Running ok-ish, around 15 FPS
+| alpha0.62
+| CACHE_FAST
+| Half (left) on the screen. X scaler and Canvas With doesn't make a difference.github issue opened< some cache problems also
 |-
 | Death Crimson OX
 | {{Playable}}
@@ -585,6 +601,14 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | alpha0.47
 |
 | 
+|-
+| Deep Fighter
+| {{Verified}}
+| {{Verified}}
+| GDI/EU
+| alpha0.62
+| CACHE_FAST
+| FMV ok (and not slow !). Menu Ok . Lot of black alpha to fix
 |-
 | Densha De Go 2
 | {{Broken}}
@@ -622,9 +646,17 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | {{Playable}}
 | {{Playable}}
 | GDI/EU
-| alpha0.41
-|
-| FMV show on the half left of screen. Menus ok. In-Game ok
+| alpha0.62
+| CACHE_VERY_FAST
+| FMV show on the half left of screen. Menus ok. In-Game ok. CACHE_VERY_FAST works Item can't be seen in menu. Probably need TRANS_SORT and/or PUNCH_TROUGH
+|-
+| Dinosaurs (Disney)
+| {{Supported}}
+| {{Playable}}
+| GDI/EU
+| alpha0.62
+| CACHE_FAST
+| FMV ok. Menu ok. Gameplay ok. CACHE_FAST at least
 |-
 | Divi Dead
 | {{Broken}}
@@ -641,6 +673,30 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | alpha0.51
 | CACHE_FAST
 | Very playable, with intro.
+|-
+| Donald Duck Quack Attack (Disney)*
+| {{Playable}}
+| {{Playable}}
+| GDI/EU
+| alpha0.62
+| 
+| CACHE_FAST. May need to tweek other options.
+|-
+| Dragon Riders
+| {{runnable}}
+| {{runnable}}
+| GDI/EU
+| alpha0.62
+| CACHE_FAST
+| Some minor alpha/transparency problem. Crash at some point in intro (when we see dinosaur/dragon). Try different CACHE modes and disable experimental stuff (JIT/Fastmem, etc...) to see if you can pass that. Try on real hardware also (only tested on dolphin)
+|-
+| Dragon Blood
+| {{Supported}}
+| {{Playable}}
+| GDI/EU
+| alpha0.62
+| CACHE_FAST
+| FIXED_DEPTH 2 HUD_PASS 2 to avoid Blue screen. Gameplay ok but slow
 |-
 | Ducati World
 | {{Broken}}
@@ -680,12 +736,20 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 |-
 | Ecco the Dolphin: Defender of the Future
 | {{Playable}}
-| {{runnable}}
+| {{Verified}}
 | GDI/Europe
-| alpha0.54
-|
-| Some graphicals bugs (the background scenary isn't showing up; it appears when you get closer: clipping?).
+| alpha0.62
+| CACHE_FAST
+| Some graphicals bugs (the background scenary isn't showing up; it appears when you get closer: clipping?). I think this game needs fog (not implemented yet)
 |-
+| ECW The Energy Rule
+| {{Playable}}
+| {{Playable}}
+| GDI/Europe
+| alpha0.62
+| CACHE_FAST PUNCH_TROUGH
+| FMV ok. Menu Okish.
+|- 
 | Egg Elemental Gimmick Gear
 | {{Playable}}
 | {{Playable}}
@@ -693,6 +757,14 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | alpha0.58
 |
 | FMV ok
+|-
+| European Super League
+| {{Runnable}}
+| {{Runnable}}
+| GDI/EU
+| alpha0.62
+|
+| Crash when starting a match
 |-
 | Evil Dead
 | {{Verified}}
@@ -717,6 +789,22 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | alpha0.13
 |
 | Dialogue and textures are extremely bugged but runs fine without crashing
+|-
+| Evolution 2
+| {{Playable}}
+| {{Playable}}
+| GDI/USA
+| alpha0.62
+|
+| Have to wait a long time loading black screen (30 seconds at least) to see something. FMV mostly Ok. Menu Ok. Try CACHE_FAST or VERY_FAST for more performance. Some Z-fighting
+|-
+| Exhibition of speed
+| {{Playable}}
+| {{Playable}}
+| GDI/USA
+| alpha0.62
+| CACHE_FAST
+| Globally ok. Works with CACHE_FAST
 |}
 
 ====== F ======
@@ -730,13 +818,21 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 ! style="width:5%" |Preset
 ! style="width:50%" |Notes
 |-
-| F1 World grand prix
+| F1 Racing championship
 | {{Runnable}}
 | {{Runnable}}
 | GDI/EU
-| alpha0.28
-| BPP to
-| takes time to load. Green FMV. Menus hidden even with CACHE_NORMAL and 4BPP/8BPP to RGB565. Good candidate for dev/debug
+| alpha0.62
+| 
+| FMV ok. Menu ok. Freeze when trying to launch race (not a regression)
+|-
+| F1 World grand prix
+| {{Verified}}
+| {{Verified}}
+| GDI/EU
+| alpha0.62
+| SPLITSCREEN
+| FMV ok. Menus hidden even with CACHE_NORMAL and 4BPP/8BPP to RGB565. Good candidate for dev/debug. Gameplay ok. TRANS_SORT or PUNCH_TROUGH or RENDER_TO_TEX needed. SPLITSCREEN needed for car's mirror
 |-
 | F1 World grand prix II
 | {{Runnable}}
@@ -747,12 +843,12 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | takes time to load. Menus hidden even with CACHE_NORMAL and 4BPP/8BPP to RGB565 and ADVANCED_ALPHA. Good candidate for dev/debug.  ?
 |-
 | F355 Challenge Passione Rossa
-| {{Verified}}
-| {{Verified}}
+| {{Playable}}
+| {{Playable}}
 | GDI/EU
-| alpha0.30
-|
-| Can go into gameplay but graphism is messy
+| alpha0.62
+| SPLITSCREEN
+| Menu lacks something. Gameplay ok. SPLITSCREEN needed for car's mirror
 |-
 | Faster than speed (Atomiswave port)
 | {{verified}}
@@ -771,12 +867,12 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | Crash on start with small graphical artifact on corner of screen.
 |-
 | Fighting Force 2
-| {{Playable}}
-| {{Playable}}
+| {{Supported}}
+| {{Supported}}
 | GDI/EU
-| alpha 0.38
-| CACHE_NORMAL
-| around 20FPS
+| alpha 0.62
+| CACHE_FAST PUNCH_TROUGH
+| FMV ok. Menu Ok. Gameplay ok, around 30FPS. PUNCH_TROUGH for fixing lights
 |-
 | Fighting Vipers 2
 | {{Playable}}
@@ -784,7 +880,7 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | GDI/EU
 | alpha 0.38
 | CACHE_NORMAL
-| around 20FPS
+| FMV ok. around 20FPS.
 |-
 | Force Five (Atomiswave)
 | {{runnable}}
@@ -794,13 +890,29 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | 
 | Endless time on VS screen
 |-
-| Floigan Bros.
-| {{not_tested}}
-| {{not_tested}}
-| ?
+| Floigan Bros episode 1
+| {{broken}}
+| {{broken}}
+| GDI/EU
+| alpha 0.62
+| 
+| Black screen freeze. Tested in a0.28, same (not a regression)
+|-
+| Freestyle scooter
+| {{verified}}
+| {{verified}}
+| GDI/EU
+| alpha 0.62
+| 
+| some FMV broken. Menu Trash. Gameplay all green even in CACHE_NORMAL. Wait for the bugfix/regression of virtua fighter 3tb
+|-
+| Fur Fighters
+| {{Runnable}}
+| {{Runnable}}
+| GDI/EU
+| alpha 0.62
 |
-|
-|
+| DEPTH tight + hud pass for everything TRANS SORT or PUNCH TROUGH for menu JOJO_FIX or RENDER_DELAY for main gameplay = didn't work. Freeze when entering gameplay
 |-
 | FX Unit Yuki The Henshine Engine
 | {{Broken}}
@@ -831,12 +943,28 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 |
 |-
 | Gauntlet Legend
-| {{Runnable}}
-| {{Runnable}}
+| {{Supported}}
+| {{playable}}
 | GDI/EU
-| alpha0.28
+| alpha0.62
+| CACHE_FAST
+| FMV ok. Menu Ok. Gameplay ok. Almost 100% on wii
+|-
+| Gigawing
+| {{Supported}}
+| {{playable}}
+| GDI/EU
+| alpha0.62
+| CACHE_FAST
+| Menu Ok. Gameplay ok. Almost 100% on wii
+|-
+| GK - Giant Killer
+| {{Broken}}
+| {{Broken}}
+| GDI/EU
+| alpha0.62
 |
-| Green FMV
+| Hangs at SEGA Screen
 |-
 | Grandia II
 | {{Verified}}
@@ -858,8 +986,8 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | {{Playable}}
 | {{Playable}}
 | GDI/EU
-| alpha0.50
-| CACHE_FAST
+| alpha0.62
+| CACHE_NORMAL
 | FMV ok. Menu ok. 28 FPS in CACHE_VERY_FAST mode but trashy graphics in that case
 |-
 | GTA 3 (homebrew/fan port)
@@ -942,9 +1070,9 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | {{Verified}}
 | {{Verified}}
 | GDI/EU
-| alpha0.38
-|
-| Messy FMV like alone in the dark. Messy in gameplay
+| alpha0.62
+| CACHE_FAST
+| Messy FMV like alone in the dark. Gameplay seems ok
 |-
 | Heavy Metal: Geomatrix
 | {{Runnable}}
@@ -952,7 +1080,7 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | GDI/?
 | alpha0.47
 |
-| Intro works perfect and then stuck on black screen
+| Intro ok. Menu Ok at first but then stuck on black screen
 |-
 | Hello Kitty : Lovely fruit Park
 | {{Broken}}
@@ -1019,12 +1147,12 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | Game Launch, stucked to "Now checking" (Play Wii version instead ;) )
 |-
 | Hydro Thunder*
-| {{Playable}}
+| {{Supported}}
 | {{Playable}}
 | GDI/EU
-| alpha0.29
-| CACHE_VERY_FAST
-| Around 15 Fps. No Music
+| alpha0.62
+| CACHE_FAST
+| Menu Ok. Gameplay ok. CACHE_FAST ARM_SPEED 5 Mhz & Audio Buffer 1
 |}
 
 ====== I ======
@@ -1118,6 +1246,14 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 ! style="width:5%" |Preset
 ! style="width:50%" |Notes
 |-
+| Kao The Kangourou
+| {{Verified}}
+| {{Verified}}
+| CDI/?
+| alpha0.62
+|
+| Remanence problem. Fixable with PPZ-Write off but accuracy suffers.
+|-
 | Karous*
 | {{Broken}}
 | {{Broken}}
@@ -1142,26 +1278,53 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 |
 | Freeze on boot/Runnable on nullDC-PSP
 |-
+| King Of Fighters 2000
+| {{Broken}}
+| {{Broken}}
+| GDI/JP
+| alpha0.62
+|
+| Freeze on boot at sega logo
+|-
+| King Of Fighters 2001
+| {{Broken}}
+| {{Broken}}
+| GDI/JP
+| alpha0.62
+|
+| Freeze on boot at sega logo
+|-
+| King Of Fighters 2002
+| {{Broken}}
+| {{Broken}}
+| GDI/JP
+| alpha0.62
+|
+| Freeze on boot at sega logo
+|-
 | King Of Fighters Neowave (hack/Atomiswave port)
 | {{Broken}}
 | {{Broken}}
 | GDI/?
 | alpha0.52
 |
-| Freeze on boot
+| Freeze on boot at sega logo
 |-
-| King of Fighters '99: Evolution
-| {{not_tested}}
-| {{not_tested}}
-| ?
-|-
-| King of Fighters: The Dream Macth 1999
+| King of Fighters: Evolution (KOF 99)
 | {{Supported}}
-| {{not_tested}}
+| {{Playable}}
+| GDI/US
+| alpha0.63
+| CACHE_NORMAL FIXED_DEPTH2 CANVAS_SIZE 320
+| FMV ok. Menu Ok. CANVAS_SIZE 320. LOW for 240p mode. Don't use "VGA compatible" hack version (1/4 screen displayed)
+|-
+| King of Fighters: The Dream Match 1999
+| {{Supported}}
+| {{Playable}}
 | CDI/?
 | alpha0.61
-| CANVAS_WIDTH (320) SPEED LIMITER GRAPHICS LOW TMEM CACHE ASYNCH RENDER 2D FRAMEBUFFER TRANS SORT FIXED DEPTH (TIGHT FIX Z FGHT) ACCURANCY (BALLANCED) JIT BCACHE FPU PIN JIT ALIGN
-| Game runs fine 60fps, but there's no music in the stages (Need CDDA Support in future to fix)
+| CANVAS_WIDTH (320) SPEED LIMITER GRAPHICS LOW TMEM CACHE ASYNC_RENDER 2D FRAMEBUFFER TRANS_SORT FIXED_DEPTH (TIGHT FIX Z FGHT) ACCURACY (BALLANCED) JIT BCACHE FPU PIN JIT ALIGN
+| Game runs fine 60fps. Don't use "VGA compatible" hack version (1/4 screen displayed)
 |-
 | KISS Psycho Circus: The Nightmare Child
 | {{Broken}}
@@ -1183,6 +1346,14 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 ! style="width:5%" |Preset
 ! style="width:50%" |Notes
 |-
+| Last Blade 2
+| {{Broken}}
+| {{Broken}}
+| GDI/EU
+| alpha0.62
+| 
+| Freeze at sega logo (see github issue)
+|-
 | Last Hope Pink Bullets
 | {{Broken}}
 | {{Broken}}
@@ -1192,12 +1363,12 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | Black screen / Crash
 |-
 | Legacy of Kain: Soul Reaver**
-| {{Playable}}
-| {{Playable}}
+| {{Supported}}
+| {{Supported}}
 | GDI/EU
-| alpha0.38
+| alpha0.63
 | CACHE_FAST
-| Menu Black (use POD2 fix ?). Gameplay ok 35 fps
+| FMV ok. Menu ok with FIXED_DEPTH 2 but gameplay maybe buggy in that case. Test on real hardware and report. Gameplay ok 60 fps
 |-
 | LOL: Lack of Love
 | {{Runnable}}
@@ -1206,6 +1377,14 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | alpha0.47
 |
 | Opening fmv works besides audio issues, but following it the game hangs on a black screen.
+|-
+| Looney Tunes Space race
+| {{Playable}}
+| {{Playable}}
+| GDI/EU
+| alpha0.62
+| DEPTH_CLIP CACHE_NORMAL RENDER_DELAY
+| FMV Messy & flickers. Z-Fighting, use DEPTH_CLIP 2. No sound but music ok. RENDER_DELAY seems to fix FMV flickering
 |}
 
 ====== M ======
@@ -1226,6 +1405,14 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | alpha0.58
 |
 | FMV slow, audio problems.  In-game looks fantastic, controls probably require classic/gamecube
+|-
+| Maken X
+| {{Supported}}
+| {{Playable}}
+| GDI/EU
+| alpha0.62
+| CACHE_FAST
+| Seems ok I just watched intro
 |-
 | Magforce Racing
 | {{Verified}}
@@ -1252,12 +1439,12 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 |
 |-
 | Marvel vs. Capcom: Clash of Super Heroes
-| {{Playable}}
-| {{Playable}}
+| {{Supported}}
+| {{Supported}}
 | GDI/EU
-| alpha 0.47
-|
-| Try 2D Framebuffer and other options. 
+| alpha 0.62
+| CACHE_FAST LOW
+| Try 2D Framebuffer and other options. CACHE_VERY_FAST make the menu slower (?). 240p game so use LOW. Disable ASYNC_RENDER to reduce input lag but may cause Flickering
 |-
 | Marvel vs. Capcom 2: New Age of Heroes
 | {{Supported}}
@@ -1283,13 +1470,21 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 |
 |
 |-
-| Metropolis Street Racer
-| {{Verified}}
-| {{Verified}}
+| MDK2
+| {{runnable}}
+| {{runnable}}
 | GDI/EU
-| alpha0.28
+| alpha0.62
 |
-| Green FMV. Menu Ok (20/30 FPS) Gameplay around 10FPS
+| Select langage then freeze. Not a regression
+|-
+| Metropolis Street Racer
+| {{Supported}}
+| {{Playable}}
+| GDI/EU
+| alpha0.62
+| CACHE_FAST
+| FMV ok. Menu Ok. Gameplay Ok. Please test on real console and fine tune preset. trans sort / punch trough / rendeer to tex / decal alpha may be needed
 |-
 | Midway's Greatest Arcade Hits Vol. 1
 | {{not_tested}}
@@ -1307,21 +1502,37 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 |
 | [WinCE]
 |-
-| Mortal Kombat Gold**
-| {{Playable}}
-| {{Playable}}
+| Millenium Soldier
+| {{Runnable}}
+| {{Runnable}}
 | GDI/EU
-| alpha0.28
 |
-| Black screen on intro but we can hear sound. In-game is correct, around 30 FPS
+|
+| FMV Ok (CMPBR for the infograme logo). Freeze when starting a game (or very long loading time...). Same problem in a0.28
 |-
-| Mr Driller**
+| Moho
 | {{Verified}}
 | {{Verified}}
 | GDI/EU
-| alpha0.28
+| alpha0.62
 |
-| Very fast with CI4/CI8 FAST and CACHE_VERY_FAST (50FPS) but janky graphic
+| Can enter game but artifact then FIFO error (opcode related) ?
+|-
+| Monaco Grand Prix 2**
+| {{Verified}}
+| {{Verified}}
+| GDI/EU
+| alpha0.62
+| 
+| Texture ingame weird even with CACHE_QUALITY. FIXED_DEPTH doesn't resolve this also
+|-
+| Mortal Kombat Gold**
+| {{Supported}}
+| {{Supported}}
+| GDI/EU
+| alpha0.28
+| CACHE_VERY_FAST
+| Black screen on intro (change FMV format/Cache/2D Frambuffer preset?) but we can hear sound. In-game is correct, around 30 FPS
 |-
 | Mr Driller**
 | {{Supported}}
@@ -1330,6 +1541,14 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | alpha0.63
 | CACHE_VERY_FAST TRANS_SORT=ON CI4_FAST CI8_FAST
 | White background during main gameplay. TRANS_SORT=ON needed for menu
+|-
+| Ms Pacman**
+| {{Playable}}
+| {{Playable}}
+| GDI/EU
+| alpha0.63
+| CACHE_FAST
+| FMV ok. Menu Okish. Gameplay ok. Test with more preset if some stuff don't appear
 |}
 
 ====== N ======
@@ -1367,6 +1586,54 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 |
 | Some visual graphic issues
 |-
+| NBA 2K
+| {{Playable}}
+| {{Verified}}
+| GDI/EU
+| alpha0.62
+| CACHE_FAST
+| FMV ok. Menu ok. Very_fast is trash. Very slow.
+|-
+| NBA 2K2
+| {{runnable}}
+| {{runnable}}
+| GDI/EU
+| alpha0.62
+| CACHE_FAST
+| FMV ok. Menu okish. Very_fast not tested. Can't enter main gameplay
+|-
+| NBA Hoops
+| {{playable}}
+| {{playable}}
+| GDI/?
+| alpha0.62
+| CACHE_FAST
+| FMV ok. Menu okish. Very_fast trash in menu. Some crashes (unknow pointer/Invalid range in CopyFromEmu)
+|-
+| NBA Showtime
+| {{Supported}}
+| {{Supported}}
+| GDI/EU
+| alpha0.62
+| CACHE_FAST
+| FMV doesn't show, try using different FMV FORMAT and CACHE and 2D Framebuffer values. Minor Z-Fighting on dolphin in gameplay
+|-
+| NFL Blitz (midway)
+| {{playable}}
+| {{playable}}
+| GDI/EU
+| alpha0.62
+| CACHE_FAST
+| Globally runs but slow on Wii. Minor Z-Fighting
+|-
+| NFL Quaterback
+| {{broken}}
+| {{broken}}
+| GDI/EU
+| alpha0.62
+| 
+| Freeze at SEGA logo
+|-
 | Never 7
 | {{Broken}}
 | {{Broken}}
@@ -1374,6 +1641,14 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | alpha0.05
 |
 | Boot directly to BIOS (bin/cue not supported ?)
+|-
+| NHL 2k
+| {{Verified}}
+| {{Verified}}
+| GDI/EU
+| alpha0.62
+| 
+| FMV doesn't show, try using different FMV FORMAT and CACHE and 2D Framebuffer values. Crash at "save game". Use JOJO FIX and/or RENDER_DELAY to bypass that. Ingame trash, fifo error happens.
 |-
 | Nikketsu Niki English Patch
 | {{Playable}}
@@ -1387,9 +1662,9 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | {{Broken}}
 | {{Broken}}
 | GDI/EU
-| alpha0.38
+| alpha0.62
 |
-| Freeze
+| Freeze at sega logo
 |-
 | NFL 2K
 | {{not_tested}}
@@ -1436,12 +1711,12 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 ! style="width:50%" |Notes
 |-
 | Omikron: The Nomad Soul
-| {{Verified}}
-| {{Verified}}
+| {{Supported}}
+| {{Supported}}
 | GDI/EU
-| alpha0.38
-|
-| FMV mostly ok. Put CMBR if doesn't display well. Menu Ok. Gameplay Trash
+| alpha0.62
+| CACHE_NORMAL DEPTH_CLIP=2 HUD_PASS
+| FMV mostly ok. Put CMBR if doesn't display well. Menu Ok. Z-fighting so Depth_clip needed. May need to refine preset if some element doesn't display
 |-
 | OOga Booga
 | {{broken}}
@@ -1761,7 +2036,7 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 ! style="width:5%" |Format
 ! style="width:5%" |Version
 ! style="width:5%" |Preset
-! style="width:50%" |Notes
+! style="width:50%" |Notesspec
 |-
 | Sakura Wars Columns 2 (English Patched)
 | {{Playable}}
@@ -1775,9 +2050,9 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | {{Playable}}
 | {{Verified}}
 | GDI/EU
-| alpha0.44
-| TRANS_SORT CACHE_VERY_FAST FPS_BOOST ASYNC_RENDER TMEM_CACHE
-| TRANS_SORT to see menu is mandatory. Interesting result, could be in a Playable state if performance and graphics gets better. 60% performance for now, could be 80% on Wii in the future. Probably Playable on WiiU
+| alpha0.62
+| TRANS_SORT CACHE_VERY_FAST FPS_BOOST
+| TRANS_SORT to see menu is mandatory. Interesting result, could be in a Playable state if performance and graphics gets better. 60%70M speed. Probably Playable on WiiU
 |-
 | San Francisco Rush 2049
 | {{not_tested}}
@@ -1815,9 +2090,9 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | {{Runnable}}
 | {{Runnable}}
 | GDI/EU
-| alpha0.28
-|
-| Green FMV. Menu okish but can't see what's selected.
+| alpha0.62
+| CACHE_FAST
+| FMV ok. Menu okish for most. Game trash, speed around 25%. CACHE_VERY_FAST is the only way to have 80% speed, but janky menu & graphics. CACHE_QUALITY has perfect menu. Run into an error, maybe disable fastmem ?
 |-
 | Sega Rally 2
 | {{Broken}}
@@ -1831,9 +2106,25 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | {{Supported}}
 | {{Playable}}
 | GDI/JP
-| aplha0.50
+| alpha0.62
 | CACHE_FAST FRAMEBUFFER_2D FPS_BOOST
-| ADVANCED_ALPHA needed for displaying score correctly (Can use FPS_BOOST thus). Activate Framebuffer 2D
+| ADVANCED_ALPHA needed for displaying score correctly (Can use FPS_BOOST thus). Activate Framebuffer 2D (especially in cache_very_fast)
+|-
+| Sega Worldwide Soccer
+| {{not_tested}}
+| {{not_tested}}
+| GDI/PAL
+| alpha0.62
+| 
+| please test to see if it's better than Euro edition
+|-
+| Sega Worldwide Soccer (Euro Edition)
+| {{Playable}}
+| {{Verified}}
+| GDI/EU
+| alpha0.62
+| CACHE_VERY_FAST FPS_BOOST
+| FMV ok. Menu not very good. Audio problems. OFFSET_COLOR to off for correct field. rgb565 to on for public.
 |-
 | Seven Mansions
 | {{Playable}}
@@ -1855,9 +2146,9 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | {{Runnable}}
 | {{Runnable}}
 | GDI/JP
-| alpha0.17
+| alpha0.62
 |
-| Menu Ok. Freeze at "Hong Kong" (probably fixed in recent version)
+| Menu Ok. Freeze at "Hong Kong" (GetMemPtr unsupportd area for address)
 |-
 | Sidney 2000
 | {{Verified}}
@@ -1875,6 +2166,22 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | CACHE_NORMAL
 | Lots of flashing problem when entering gameplay
 |-
+| Silver
+| {{Runnable}}
+| {{Runnable}}
+| GDI/EU
+| alpha0.62
+| 
+| FMV ok. Freeze in black screen then.
+|-
+| Slave Zero
+| {{broken}}
+| {{broken}}
+| GDI/EU
+| alpha0.62
+| 
+| Freeze at sega logo
+|-
 | Skies of Arcadia*
 | {{Playable}}
 | {{Playable}}
@@ -1882,6 +2189,14 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | alpha0.47
 |
 | 
+|-
+| Snow Surfer
+| {{supported}}
+| {{playable}}
+| alpha0.62
+| GDI/EU
+| CACHE_FAST TRANS_SORT
+| every CACHE works at some extend. TRANS_SORT and/or PUNCH_TROUGH needed for menu
 |-
 | Sno-Cross Championship Racing
 | {{not_tested}}
@@ -1891,13 +2206,21 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 |
 | [WinCE]
 |-
-| Sonic Adventure*
-| {{Verified}}
-| {{Verified}}
+| Soldier Of Fortune**
+| {{Playable}}
+| {{Playable}}
 | GDI/PAL
-| alpha0.28
-|
-| Between 12 and 20 FPS in VERY_FAST CACHE
+| alpha0.62
+| CACHE_FAST
+| FMV bad scaling (its a regression see github issue). Menu Ok. Gameplay : textures are black (tryed trans_sort and offset color = no changes)
+|-
+| Sonic Adventure*
+| {{Supported}}
+| {{Playable}}
+| GDI/PAL
+| alpha0.62
+| CACHE_FAST
+| FMV ok. Menu Ok. Gameplay ok but a bit slow
 |-
 | Sonic Adventure 2*
 | {{Playable}}
@@ -1907,13 +2230,21 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | ASYNC_RENDER TMEM_CACHE CACHE_FAST FIXED_DEPTH = tight
 | Put FIXED DEPTH to "Tight" to avoid Z-Fighting. Not satsifable performance for a Sonic Game
 |-
+| Sonic R (recomp)
+| {{broken}}
+| {{broken}}
+| GDI/USA
+| alpha0.62
+| 
+| Black screen like GTA3
+|-
 | Sonic Shuffle
 | {{Broken}}
 | {{Broken}}
 | GDI/?
 | alpha0.58
 |
-| White Screen
+| Freeze at SEGA Logo like a bunch of games
 |-
 | Soul Calibur*
 | {{Verified}}
@@ -1927,9 +2258,25 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | {{Playable}}
 | {{Playable}}
 | GDI/EU
-| alpha0.57
-|
-| 50 FPS ingame but some bugs
+| alpha0.62
+| CACHE_VERY_FAST
+| FMV ok,  Menu ok50 FPS ingame
+|-
+| Spawn
+| {{Playable}}
+| {{Playable}}
+| GDI/EU
+| alpha0.62
+| 
+| FMV ok. Lot of Z-fighting (need FIXED_DEPTH but makes menu buggy ?). TRANS_SORT fix black stuff. Test on real hardware to get the correct preset. CACHE_QUALITY has the best menu. CACHE_VERY_FAST is crap but has correct menu
+|-
+| Spec ops 2
+| {{Verified}}
+| {{Verified}}
+| GDI/EU
+| alpha0.62
+| 
+| Intro Ok. Menu not ok, . Progress bar appears with depth/hud_pass stuff. Not a regression. Maybe will be fixed in future version with other fixes
 |-
 | South Park: Chef's Luv Shack
 | {{not_tested}}
@@ -1972,20 +2319,20 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | FMV ok. Start menu garbled.  Gameplay is okay but there are many graphical issues. Texture-fast fixes the menu text but makes gameplay more garbled.
 |-
 | Speed devils
-| {{Verified}}
-| {{Verified}}
+| {{playable}}
+| {{playable}}
 | GDI/EU
-| alpha0.28
-|
-| Can go in-game. Around 10FPS
+| alpha0.62
+| CACHE_FAST FPS_BOOST TRANS_SORT
+| FMV ok. Menu Ok. Gameplay ok. Fix cars without door with TRANS_SORT. VERY_FAST_CACHE is acceptable but I recommend CACHE_FAST at least. Can use FPS_BOOST. Building messy in hollywood = no idea how to fix it
 |-
 | Spider-Man**
 | {{Playable}}
 | {{Playable}}
 | GDI/?
 | alpha0.58
-|
-| Working well but has audio issues.  Classic controller turned on seemed to be buggy, couldn't use controller.
+| CACHE_FAST
+| FMV ok. Menu Ok. Game ok but some depth fight. CACHE_VERY_FAST is trash
 |-
 | Spirit of Speed 1937
 | {{not_tested}}
@@ -2319,13 +2666,29 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 ! style="width:5%" |Preset
 ! style="width:50%" |Notes
 |-
+| V-Rally 2
+| {{Verified}}
+| {{Verified}}
+| GDI/EU
+| alpha0.62
+|
+| FMV ok. Menu ok with some combinaison (can't reproduce at the moment...). Gameplay Trash
+|-
+| Vanishing Point
+| {{Playable}}
+| {{Verified}}
+| GDI/EU
+| alpha0.62
+|
+| 50Hz/60Hz screen trash. Intro trash. FMV Ok. Menu Trash. Gameplay okish. Please try some stuff to improve. Please test in interpreter also
+|-
 | Vigilante 8
 | {{Runnable}}
 | {{Runnable}}
 | GDI/EU
-| alpha0.28
+| alpha0.62
 |
-| Not good yet
+| Crash when loading race
 |-
 | Virtua Cop 2
 | {{Broken}}
@@ -2336,20 +2699,20 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | [WinCE] Black (or white ?) screen
 |-
 | Virtua Fighter 3b
-| {{Verified}}
+| {{Playable}}
 | {{Verified}}
 | GDI/EU
-| alpha0.28
-|
-| Runs okish but not fast enough. Better with CACHE_NORMAL
+| alpha0.62
+| CACHE_FAST
+| Runs okish but not fast enough on Wii. Regression spotted at loading screen. Being investigated atm.
 |-
-| Virtua Striker
-| {{Verified}}
+| Virtua Striker 2
+| {{Playable}}
 | {{Verified}}
 | GDI/EU
-| alpha0.28
-|
-| Runs okish but not fast enough. Better with CACHE_NORMAL
+| alpha0.62
+| CACHE_FAST
+| VMU menu ok (on dolphin : DEPTH_CLIP off/dolphin). FIXED_DEPTH tight ? Runs okish but not fast enough.
 |-
 | Virtua Tennis
 | {{Verified}}
