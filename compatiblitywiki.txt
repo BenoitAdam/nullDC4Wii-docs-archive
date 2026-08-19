@@ -33,11 +33,6 @@
 |The game has not been tested for now
 |}
 
-== Retest broken games please ! ==
-
-
-<b>Chuchu Rocket is launchable since alpha 0.26 !! Please re-test all broken games that haven't been tested at least on alpha0.26 !</b>
-
 == Testing procedure & creating the best preset ==
 
 Test on Dolphin or a Real Wii. Dolphin render can be better than Wii
@@ -84,6 +79,7 @@ Creating the best preset for the game method :
 * alpha0.25 = no sound and few compatibility but might get some good suprise
 * alpha0.28 = the state after
 * alpha 0.40 = good performance
+* alpha 0.45 = interesting release & basic preset
 
 If you find a regression, find the exact version before/after the regression
 
@@ -350,9 +346,9 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | {{Playable}}
 | {{Verified}}
 | GDI/?
-| alpha0.47
-|
-| Graphical defects, no sound. Crashed after opening cutscene.
+| alpha0.62
+| CACHE_FAST OFFSET_COLOR(OFF)
+| Crashed after opening cutscene ? Please re-test, may have been fixed with recent jit/bcache/fastmem
 |-
 | Blue Submarine
 | {{Playable}}
@@ -368,7 +364,23 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | GDI/US
 | alpha0.50
 | CACHE_NORMAL
-| FMV a bit slow (especially on Wii). Menu Ok. Gameplay ok
+| FMV a bit slow (especially on Wii). Menu Ok. Gameplay ok. Minor problem on transparency hiding stuff when bomb explodes
+|-
+| Border down
+| {{broken}}
+| {{broken}}
+| GDI/US
+| alpha0.62
+| 
+| White screen like a WinCE game
+|-
+| Buggy heat
+| {{runnable}}
+| {{runnable}}
+| GDI/?
+| alpha0.62
+| 
+| Currently investigating a depth issue. Was working in alpha0.29
 |-
 | Bust A Move4**
 | {{Broken}}
@@ -998,13 +1010,13 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 |
 | Freeze
 |-
-| GTA 3 : Vice City(homebrew/fan port)
+| GTA 3 : Vice City(homebrew/fan port)*
 | {{Broken}}
 | {{Broken}}
 | CDI/?
 | alpha0.28
 |
-| Run to BIOS
+| Run to BIOS. There's a native port out there for Wii, check it out !
 |-
 | Godzilla Generation
 | {{Runnable}}
@@ -1470,7 +1482,7 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 |
 |
 |-
-| MDK2
+| MDK2*
 | {{runnable}}
 | {{runnable}}
 | GDI/EU
@@ -1746,13 +1758,29 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 ! style="width:5%" |Preset
 ! style="width:50%" |Notes
 |-
-| Pen Pen
+| Panzer Front
+| {{Supported}}
 | {{Playable}}
+| GDI/US
+| alpha0.62
+| CACHE_FAST TRANS_SORT
+| FMV ok but some tearing. CACHE_VERY_FAST is trash. Sometimes smokes are letters. Smoke transparency hide what's beneath, same problem as bomberman. TRANS_SORT helps for menu transparency
+|-
+| Pier Solar and the Great Architects
+| {{broken}}
+| {{broken}}
+| GDI/US
+| 
+| 
+| White screen. (WinCE ?)
+|-
+| Pen Pen
+| {{Supported}}
 | {{Playable}}
 | GDI/EU
-| alpha0.28
-|
-| Better with CACHE_NORMAL to the cost of FPS
+| alpha0.62
+| CACHE_FAST
+| CACHE_VERY_FAST is meh. CACHE_QUALITY fixes all the problem (including logo) but crappy FPS. Some alpha (snow) hiding other alpha texture. Probably same problem as bomberman
 |-
 | Phantasy Star Online
 | {{Broken}}
@@ -1770,13 +1798,29 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 |
 | Runs but you need a serial number so unplayable for now....  :/
 |-
+| Planet Ring
+| {{playable}}
+| {{playable}}
+| GDI/EU
+| alpha0.62
+| CACHE_FAST
+| It's an online game only I think ?
+|-
+| Plasma World - Star Gladiator Episode 2 (Capcom)
+| {{Supported}}
+| {{playable}}
+| GDI/EU
+| alpha0.62
+| CACHE_NORMAL
+| CACHE_VERY_FAST is trash. CACHE_FAST is okish. CACHE_NORMAL is safer. Intro crash. Demo crash on dolphin (pur FAST_MEM to off ?) Menu Ok. Gameplay ok.
+|-
 | POD 2
 | {{Playable}}
 | {{Playable}}
 | GDI/EU
-| alpha0.39
+| alpha0.62
 |
-| Put OFF for RGB565_ALPHA, otherwise menu doesn't appear
+| Put OFF for RGB565_ALPHA, otherwise menu doesn't appear. Cars are surrounded by blue-ish texture. Not a regression. Something isn't well implemented.
 |-
 | Postal (homebrew)
 | {{broken}}
@@ -1805,50 +1849,58 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | Prince of Persia: Arabian Nights**
 | {{Runnable}}
 | {{Runnable}}
-| GDI/?
-| alpha0.58
+| GDI/US
+| alpha0.62
 |
-| Runs but doesn't advance on selecting a new game.
+| Runs but doesn't advance on selecting a new game. (dev message : "BEEP"). Xale00 personal advice : this game is utterly bad (i finished it), don't play that, play Prince of Persia on Wii !
 |-
 | Pro Pinball
 | {{Runnable}}
 | {{Runnable}}
 | GDI/EU
-| alpha0.28
+| alpha0.63
 |
-| Can't go past the movie, black screen freeze
+| FMV Messy. Hard to get past the movie, black screen. I waas able once to go beyond further by modifying CORE (page 5 setup)). Interpreter : doesn't go far.
 |-
 | Project Justice
 | {{Playable}}
 | {{Playable}}
 | GDI/EU
-| alpha0.41
-|
-| Best result around 25/30 FPS in-game (better in vWii). Try to tweak with parameters. 66% speed for now in starting fight (Arcade => AAA => round 1, fight)
+| alpha0.62
+| CACHE_NORMAL
+| Intro ok, menu ok. Gameplay meh. CACHE_NORMAL is the lowest minimum acceptable. ARM_SPEED to 5 Mhz works. can put graphics=low to gain a few %FPS
 |-
-| Proppeler arena
-| {{verified}}
-| {{verified}}
+| Propeller arena
+| {{Playable}}
+| {{Playable}}
+| GDI/??
+| alpha 0.62
+| CACHE_FAST FIXED_DEPTH2/HUD_PASS2
+| Intro ok. Menu flickers a bit. Some z-fighting = Put DEPTH_CLIP2 & HUD_PASS=2. 2 player need SPLITSCREEN but it crashes anyway (not a regression)
+|-
+| Psychic Force 2012**
+| {{Runnable}}
+| {{Runnable}}
 | GDI/EU
-| alpha 0.28
+| alpha 0.62
 |
-| Runs slow (8 fps in menu,  12 FPS in game)
+| Freeze after memory card check. Test on real wii hardware with already setupVMU. Not a regression, same error in alpha0.28
 |-
 | Puyo Puyo! DA (English Patched)*
 | {{Playable}}
 | {{Playable}}
 | GDI/?
-| alpha0.58
-|
-| Good framerate/graphics but timing indicators missing (instant lose) / Works well besides audio issues.  Looks Great
+| alpha0.62
+| CACHE_VERY_FAST TRANS_SORT
+| Dancing Game - Works well besides audio issues.  Looks Great. TRANS_SORT needed for transparency but seems not mandatory (minor fps loss)
 |-
 | Puyo Puyo 4/n
-| {{Runnable}}
-| {{Runnable}}
-| GDI/EU
-|
-|
-| Green FMV / Garbage graphic no menu
+| {{Verified}}
+| {{Verified}}
+| GDI/JP
+| alpha0.62
+| CACHE_NORMAL
+| FMV ok. Menu okish. Gameplay trash. Need investigation. Probably need a hack similar to Hokuto No Ken
 |-
 | Puyo Puyo Fever*
 | {{broken}}
@@ -1906,6 +1958,14 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 ! style="width:5%" |Preset
 ! style="width:50%" |Notes
 |-
+| Racing Simulation Monaco Grand Prix Online
+| {{Verified}}
+| {{Verified}}
+| ?
+|
+|
+| Menu Ok. Gameplay trash. Same as Monaco Grand Prix 
+|-
 | Railroad Tycoon II
 | {{not_tested}}
 | {{not_tested}}
@@ -1934,25 +1994,41 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | {{Playable}}
 | {{Playable}}
 | GDI/?
-| alpha0.50
-| TRANS_SORT
-| Game demo or Getting out of the pirate boat gets lots of Z-Fighting as in Sonic Adventure 2. Try FIXED DEPTH to "Tight" to avoid Z-Fighting : hud and some elements disapears. Same problem a Cannon Spike. TRANS_SORT to fix blackish Lumen
+| alpha0.62
+| CACHE_VERY_FAST TRANS_SORT FIXED_DEPTH2 HUD_PASS2
+| Demo or Getting out of the pirate boat gets lots of Z-Fighting. Put FIXED DEPTH to "Tight" + HUD_PASS to 2 (Same problem a Cannon Spike). TRANS_SORT to fix blackish Lumen. CACHE_VERY_FAST is really fast for minor problems. CACHE_FAST is slow... Purple textures in first level, no idea if it's CACHE or Z-Fighting related. Was black in a0.28 probably because there was no trans_sort. Maybe need fog implementation in the future. Need to test on real hardware to see how Z-fighting is managed.
 |-
 | Ready 2 Rumble Boxing
-| {{Playable}}
+| {{Supported}}
 | {{Playable}}
 | GDI/EU
-| alpha0.42
-| CACHE_VERY_FAST
-| Green FMV. Menus Ok. Gameplay ok 25 FPS. Encouraging results with CACHE_VERY_FAST. Test with CACHE_NORMAL also
+| alpha0.62
+| CACHE_VERY_FAST PPZ_WRITE(OFF) X_SCALER(OFF)
+| Menus Ok. Gameplay ok.
 |-
 | Ready 2 Rumble Boxing: Round 2
+| {{Supported}}
+| {{Playable}}
+| GDI/EU
+| alpha0.62
+| CACHE_VERY_FAST X_SCALER(OFF)
+| Green FMV. Menus Ok.
+|-
+| Record of lodoss war
 | {{Playable}}
 | {{Playable}}
 | GDI/EU
-| alpha0.42
-| CACHE_VERY_FAST
-| Green FMV. Menus Ok. Gameplay ok 25 FPS. Encouraging results with CACHE_VERY_FAST
+| alpha0.62
+| 
+| FMV ok Menu Ok. Bit of Z-Fighting (FIXED_DEPTH2 + HUD_PASS you know now.). Haven't tested much
+|-
+| Red dog
+| {{Playable}}
+| {{Playable}}
+| GDI/EU
+| alpha0.62
+| CACHE_FAST FIXED_DEPTH2
+| probably need HUD_PASS 2. FPS_BOOST seems to work
 |-
 | Rent a Hero No 1 (English Patched)
 | {{Verified}}
@@ -1982,17 +2058,17 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | {{Supported}}
 | {{Playable}}
 | GDI/?
-| alpha0.47
-|
-| FMV ok, Menu ok, gameplay ok. Don't forget to cap speed at 100%
+| alpha0.62
+| CACHE_VERY_FAST BLEND_MODE
+| FMV ok, Menu ok, gameplay ok. Don't forget to cap speed at 100%. BLEND_MODE absolutely needed
 |-
 | Resident Evil - Code: Veronica*
 | {{Playable}}
 | {{Playable}}
 | GDI/EU
-| alpha0.29
-|
-| FMV ok. Menu Okish with some parameters. Gameplay around 11 FPS
+| alpha0.62
+| CACHE_FAST TRANS_SORT
+| FMV ok.
 |-
 | Re-Volt**
 | {{Playable}}
@@ -2009,6 +2085,14 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | alpha0.58
 |
 | Freezes at SEGA Logo. (Launchable on NullDC PSP)
+|-
+| Roadsters**
+| {{Playable}}
+| {{Playable}}
+| GDI/EU
+| alpha0.62
+| CACHE_QUALITY PPZ_WRITE(OFF) TRANS_SORT
+| FMV messy. ultra slow at start unless CACHE_VERY_FAST or CACHE_QUALITY. Use PPZ_WRITE to fix menu. Use TRANS_SORT to fix cars
 |-
 | Run-Dim as Black Soul
 | {{Broken}}
@@ -2134,13 +2218,21 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | 
 | Menu and FMV displays on left side of screen.  In game is full screen  Couldn't figure out moving the character, probably requires classic / gamecube controller.  Will retest.
 |-
+| Shadow Man
+| {{Supported}}
+| {{Playable}}
+| GDI/JP
+| alpha0.62
+| CACHE_QUALITY FPS_BOOST
+| Sky has bug #64. Menu is ok in CACHE_QUALITY. Gameplay doesn't seem to suffer too much from fps drop due to CACHE_QUALITY usage. FPS_BOOST can be used.
+|-
 | Shenmue
 | {{Playable}}
 | {{Playable}}
 | GDI/JP
 | alpha0.62
-| CACHE_FAST ADVANCED_ALPHA
-| Menu ok. CACHE_VERY_FAST is trash.
+| CACHE_FAST
+| Menu ok. Gampelay ok. CACHE_VERY_FAST is trash.
 |-
 | Shenmue 2
 | {{Runnable}}
@@ -2262,22 +2354,6 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | CACHE_VERY_FAST
 | FMV ok,  Menu ok50 FPS ingame
 |-
-| Spawn
-| {{Playable}}
-| {{Playable}}
-| GDI/EU
-| alpha0.62
-| 
-| FMV ok. Lot of Z-fighting (need FIXED_DEPTH but makes menu buggy ?). TRANS_SORT fix black stuff. Test on real hardware to get the correct preset. CACHE_QUALITY has the best menu. CACHE_VERY_FAST is crap but has correct menu
-|-
-| Spec ops 2
-| {{Verified}}
-| {{Verified}}
-| GDI/EU
-| alpha0.62
-| 
-| Intro Ok. Menu not ok, . Progress bar appears with depth/hud_pass stuff. Not a regression. Maybe will be fixed in future version with other fixes
-|-
 | South Park: Chef's Luv Shack
 | {{not_tested}}
 | {{not_tested}}
@@ -2312,11 +2388,19 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 |-
 | Spawn: In Demon's Hand
 | {{Playable}}
-| {{Verified}}
+| {{Playable}}
 | GDI/?
-| alpha0.58
+| alpha0.62
 |
-| FMV ok. Start menu garbled.  Gameplay is okay but there are many graphical issues. Texture-fast fixes the menu text but makes gameplay more garbled.
+| FMV ok. Lot of Z-fighting (need FIXED_DEPTH but makes menu buggy ?). TRANS_SORT fix black stuff. Test on real hardware to get the correct preset. CACHE_QUALITY has the best menu. CACHE_VERY_FAST is crap but has correct menu
+|-
+| Spec ops 2
+| {{Verified}}
+| {{Verified}}
+| GDI/EU
+| alpha0.62
+| 
+| Intro Ok. Menu not ok, . Progress bar appears with depth/hud_pass stuff. Not a regression. Maybe will be fixed in future version with other fixes
 |-
 | Speed devils
 | {{playable}}
@@ -2341,6 +2425,30 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 |
 |
 | [WinCE]
+|-
+| Star Wars Demolition
+| {{verified}}
+| {{verified}}
+| GDI/EU
+| alpha0.62
+| CACHE_FAST
+| FMV ok. Menu trash, doesn't display & other stuff. PUNCH_TROUGH probably necessary. Gameplay ok
+|-
+| Star Wars Episode 1 Jedi Power battle
+| {{Supported}}
+| {{Supported}}
+| GDI/EU
+| alpha0.62
+| 
+| FMV ok. Menu okish. Gameplay ok. Keep normal as CACHE, but fast works also. Maybe need some tweak for menu ?
+|-
+| Star Wars Episode 1 Racer**
+| {{Playable}}
+| {{Verified}}
+| GDI/EU
+| alpha0.62
+| 
+| FMV messy (ok in a0.45). Menu okish. Gameplay trash, lot of Z-Fighting. Use depth-clip and stuff to find the good combinaison of parameters
 |-
 | StarLancer
 | {{not_tested}}
@@ -2382,13 +2490,21 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | LOW / CACHE_QUALITY
 | from 6 to 40 FPS depending of configuration. CACHE_QUALITY is mandatory
 |-
+| Stunt GP
+| {{playable}}
+| {{playable}}
+| CDI/EU
+| alpha0.62
+| CACHE_FAST
+| Strange black flickers. Can use CACHE_FAST. Probably need some preset tweak
+|-
 | Stupid invaders
 | {{Broken}}
 | {{Broken}}
 | CDI/EU
-| alpha0.28
+| alpha0.62
 |
-| Black screen/Freeze
+| Freeze at SEGA logo like a bunch of games
 |-
 | Sturmwind
 | {{Broken}}
@@ -2397,6 +2513,30 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | alpha0.28
 |
 | Black screen/Freeze
+|-
+| Super Charged Robot Vulkaiser (aftermarket)
+| {{Broken}}
+| {{Broken}}
+| CDI/?
+| alpha0.62
+|
+| Boot to bios
+|-
+| Super Magnetic Neo
+| {{verified}}
+| {{verified}}
+| CDI/EU
+| alpha0.62
+|
+| Has regression issue #98, otherwise very playable
+|-
+| Surf rocket racers
+| {{Verified}}
+| {{Verified}}
+| CDI/?
+| alpha0.62
+| CACHE_NORMAL
+| FMV ok. Can access main gameplay CACHE_FAST is trash. Use CACHE_VERY_FAST or CACHE_NORMAL
 |-
 | Sushi Bar (port)
 | {{verified}}
@@ -2409,10 +2549,26 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | Super Runabout San Francisco Edition
 | {{Broken}}
 | {{Broken}}
-| GDI and cue/US / EU
+| GDI/US/EU
 | alpha0.37wince
 |
 | [WinCE] Boot to BIOS
+|-
+| Suzuki AlStare Extreme Racing
+| {{Supported}}
+| {{Playable}}
+| GDI/EU
+| alpha0.62
+| CACHE_FAST TRANS_SORT
+| Loading a bit long at Sega Logo. Intro Ok. Menu Ok. Gameplay ok. TRANS_SORT Fixes lightining but make a strange tailing under the motorbike. Good framerate even on Wii otherwise
+|-
+| Sydney 2000
+| {{Supported}}
+| {{Playable}}
+| GDI/EU
+| alpha0.62
+| CACHE_FAST FIXED_DEPTH2
+| FMV okish. Intro Ok. Menu Ok. Gameplay : lots of z-fighting. Use FIXED_DEPTH tight
 |}
 
 ====== T ======
@@ -2655,7 +2811,7 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | [WinCE]
 |}
 
-====== V/W/X/Y/Z ======
+====== V ======
 
 {| class="wikitable sortable"
 ! Game title
@@ -2672,7 +2828,7 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | GDI/EU
 | alpha0.62
 |
-| FMV ok. Menu ok with some combinaison (can't reproduce at the moment...). Gameplay Trash
+| FMV ok. Menu ok with some combinaison (can't reproduce at the moment...). Gameplay Trash (remanence). Try PPZ Write OFF
 |-
 | Vanishing Point
 | {{Playable}}
@@ -2737,6 +2893,19 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | alpha0.45
 |
 | Verified by niuus
+|}
+
+====== W/X/Y/Z ======
+
+
+{| class="wikitable sortable"
+! Game title
+! style="width:10%" |WiiU
+! style="width:10%" |Wii
+! style="width:5%" |Format
+! style="width:5%" |Version
+! style="width:5%" |Preset
+! style="width:50%" |Notes
 |-
 | Wacky Racers
 | {{Verified}}
@@ -2750,29 +2919,29 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | {{Playable}}
 | {{Playable}}
 | GDI
-| alpha0.47
+| alpha0.62
 | CACHE_FAST
-| FMV ok. CACHE_FAST at least
+| FMV ok. CACHE_FAST at least. 2 player mode not supported for now.
 |-
 | Wetrix
-| {{Verified}}
-| {{Verified}}
+| {{Supported}}
+| {{Playable}}
 | GDI/EU
 | alpha0.28
-|
-| Some render problems
+| CACHE_VERY_FAST OFFSET_COLOR(OFF) TRANS_SORT=ON
+| Menu ok. Gameplay ok
 |-
 | What's Shenmue ?
-| {{Verified}}
-| {{Verified}}
+| {{playable}}
+| {{playable}}
 | GDI
-| alpha0.31
-|
-| Menu more or less ok. Some textures are missing. 7 FPS in CACHE_NORMAL
+| alpha0.62
+| 
+| Menu ok. Gameplay ok. Use same preset as Shenmue
 |-
-| Who Wants to Be a Millionaire v1.000 (2000)
+| Who Wants to Be a Millionaire
 | {{Supported}} ****
-| {{Playable}}
+| {{Supported}}
 | GDI/France
 | alpha0.56
 | BG_POLY / AUDIO BUFFERS 1
@@ -2819,12 +2988,12 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 | Freeze
 |-
 | Zero Gunner 2
-| {{not_tested}}
-| {{not_tested}}
-| ?
-|
-|
-|
+| {{Supported}}
+| {{Playable}}
+| GDI/JP
+| alpha0.62
+| CACHE_VERY_FAST
+| Menu ok. Gameplay Ok. Z-fighting, use FIXED_DEPTH(2) and probably HUD_PASS(2)
 |-
 | Zombie Revenge
 | {{Supported}}
@@ -2837,7 +3006,7 @@ List of all WinCE games here (Partial) : https://segaretro.org/Category:Dreamcas
 
 Note : * This game exist natively on Wii (see below)
 
-Note : ** This game exist on PS1 or N64 (Try WiiSX/Wiistation or Not64)
+Note : ** This game exist on PS1 or N64 (Try WiiSX/Wiistation or Not64/Wii64)
 
 == Dreamcast games existing on Wii ==
 
